@@ -11,7 +11,8 @@
   --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-body.binge {
+body.binge,
+body.play {
   --bg: #f4f5f7;
   --bg-top: #e4e4e2;
   --bg-bottom: #f4f5f7;
@@ -36,7 +37,8 @@ body.binge {
     --bezel: #0d0b0a;
   }
 
-  body.binge {
+  body.binge,
+  body.play {
     --bg: #10141c;
     --bg-top: #1a1a5c;
     --bg-bottom: #10141c;
@@ -81,7 +83,8 @@ body::before {
   background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
 }
 
-body.binge::before {
+body.binge::before,
+body.play::before {
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.48) 100%),
     linear-gradient(
@@ -98,7 +101,8 @@ body.binge::before {
 }
 
 @media (prefers-color-scheme: dark) {
-  body.binge::before {
+  body.binge::before,
+  body.play::before {
     background:
       linear-gradient(180deg, rgba(16, 20, 28, 0.28) 0%, rgba(16, 20, 28, 0.62) 100%),
       linear-gradient(
@@ -203,7 +207,8 @@ h2 {
   box-shadow: 0 10px 28px rgba(204, 85, 0, 0.28);
 }
 
-body.binge .icon {
+body.binge .icon,
+body.play .icon {
   box-shadow: 0 12px 28px rgba(18, 16, 22, 0.28);
 }
 
