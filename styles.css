@@ -11,8 +11,7 @@
   --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-body.binge,
-body.play {
+body.binge {
   --bg: #f4f5f7;
   --bg-top: #e4e4e2;
   --bg-bottom: #f4f5f7;
@@ -21,6 +20,18 @@ body.play {
   --accent: #4169e1;
   --rule: rgba(18, 24, 38, 0.12);
   --card: #fbfcfe;
+  --bezel: #121826;
+}
+
+body.play {
+  --bg: #fffdf8;
+  --bg-top: #f0c52e;
+  --bg-bottom: #ffffff;
+  --fg: #121826;
+  --muted: #4d596e;
+  --accent: #4169e1;
+  --rule: rgba(18, 24, 38, 0.12);
+  --card: #fffdf8;
   --bezel: #121826;
 }
 
@@ -37,8 +48,7 @@ body.play {
     --bezel: #0d0b0a;
   }
 
-  body.binge,
-  body.play {
+  body.binge {
     --bg: #10141c;
     --bg-top: #1a1a5c;
     --bg-bottom: #10141c;
@@ -47,6 +57,18 @@ body.play {
     --accent: #7b97ff;
     --rule: rgba(238, 242, 248, 0.14);
     --card: #171d28;
+    --bezel: #0b0e14;
+  }
+
+  body.play {
+    --bg: #1a160e;
+    --bg-top: #c9a012;
+    --bg-bottom: #1a160e;
+    --fg: #eef2f8;
+    --muted: #a8b3c7;
+    --accent: #7b97ff;
+    --rule: rgba(238, 242, 248, 0.14);
+    --card: #221c12;
     --bezel: #0b0e14;
   }
 }
@@ -83,8 +105,7 @@ body::before {
   background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
 }
 
-body.binge::before,
-body.play::before {
+body.binge::before {
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.48) 100%),
     linear-gradient(
@@ -100,9 +121,12 @@ body.play::before {
     );
 }
 
+body.play::before {
+  background: linear-gradient(180deg, #f0c52e 0%, #ffffff 100%);
+}
+
 @media (prefers-color-scheme: dark) {
-  body.binge::before,
-  body.play::before {
+  body.binge::before {
     background:
       linear-gradient(180deg, rgba(16, 20, 28, 0.28) 0%, rgba(16, 20, 28, 0.62) 100%),
       linear-gradient(
@@ -116,6 +140,10 @@ body.play::before {
         #1e1e9a 88%,
         #14146a 100%
       );
+  }
+
+  body.play::before {
+    background: linear-gradient(180deg, #c9a012 0%, #1a160e 100%);
   }
 }
 
